@@ -1,5 +1,8 @@
 ## List
+[Bronze Furnace](Bronze-Furnace)
 [Bronze Boiler](Bronze-Boiler)
+[Bronze Oven](Bronze-Oven)
+[Bronze Grinder](Bronze-Grinder)
 
 ## Colours
 * Gradient-light: `DB6600`
