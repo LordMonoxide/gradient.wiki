@@ -4,3 +4,6 @@
 
 ## Energy
 - Add energy loss
+
+## Core Dimension
+- Some sort of high-density fuel - nuclear?
